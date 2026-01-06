@@ -1,0 +1,5 @@
+{
+  "name": "Auto Mecânica Rogério - Gestão de Ordem de Serviço",
+  "description": "Um sistema simplificado de ordens de serviço para oficinas mecânicas, permitindo o cadastro de clientes, veículos e histórico de manutenções com base no rascunho oficial.",
+  "requestFramePermissions": []
+}
